@@ -1,5 +1,9 @@
 # razorpay-lite
 
+[![CI](https://github.com/0xHooman/razorpay-lite/actions/workflows/ci.yml/badge.svg)](https://github.com/0xHooman/razorpay-lite/actions/workflows/ci.yml)
+![TypeScript](https://img.shields.io/badge/TypeScript-strict-3178C6?logo=typescript&logoColor=white) ![deps](https://img.shields.io/badge/dependencies-0-brightgreen)
+![License: MIT](https://img.shields.io/badge/license-MIT-green)
+
 A small Razorpay client for Node 18+ with no dependencies. It covers orders, signature checks, webhooks and trial subscriptions, and it's written so the server, not the browser, decides whether something was paid.
 
 It was extracted from the billing module of a production SaaS.
