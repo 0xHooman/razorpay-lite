@@ -8,7 +8,7 @@
   "engines": { "node": ">=18" },
   "scripts": {
     "build": "tsc -p tsconfig.json",
-    "test": "tsc -p tsconfig.test.json && node --test \".test-dist/test/*.test.js\""
+    "test": "tsc -p tsconfig.test.json && node --test .test-dist/test/razorpay.test.js"
   },
   "keywords": ["razorpay", "payments", "india", "upi", "subscriptions", "webhook"],
   "license": "MIT",
